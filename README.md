@@ -12,6 +12,4 @@
 
 다룰수 있는 기술 : python / github / oracle database
 
-연락처 : dlsqja125@naver.com
-
 앞으로 꾸준히 배우고 성장하는 사람이 되겠습니다.
